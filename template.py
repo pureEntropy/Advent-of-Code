@@ -1,6 +1,3 @@
-puzzleInput = """"""
-exampleInput = """"""
-
 def part1():
     pass
 
